@@ -10,7 +10,7 @@
 🍂 Systems Engineering Student • QA Engineer IA • QA Automation 🍂
 </h3>
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2800&pause=1000&color=8B5E3C&center=true&vCenter=true&width=750&lines=Turning+raw+data+into+decisions+%F0%9F%A4%8E;SQL+%7C+Python+%7C+Power+BI+%7C+Excel;From+UX+design+to+data+analysis;Always+learning%2C+always+curious+%E2%98%95" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2800&pause=1000&color=8B5E3C&center=true&vCenter=true&width=750&lines=Turning+raw+data+into+decisions+%F0%9F%A4%8E;Postman+%7C+IA+%7C+API+%7C+Selenium;SQL+%7C+Python+%7C+Java+%7C+Excel;Always+learning%2C+always+curious+%E2%98%95" />
 </p>
 <br>
 
