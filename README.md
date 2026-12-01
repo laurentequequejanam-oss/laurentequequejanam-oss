@@ -7,7 +7,7 @@
 <p align="center">
 </p>
 <h3 align="center">
-🍂 Systems Engineering Student • Aspiring Data Analyst • UX-curious 🍂
+🍂 Systems Engineering Student • QA Engineer IA • QA Automation 🍂
 </h3>
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2800&pause=1000&color=8B5E3C&center=true&vCenter=true&width=750&lines=Turning+raw+data+into+decisions+%F0%9F%A4%8E;SQL+%7C+Python+%7C+Power+BI+%7C+Excel;From+UX+design+to+data+analysis;Always+learning%2C+always+curious+%E2%98%95" />
@@ -19,9 +19,8 @@
 <div align="center">
 ╭ ───────── 🤎 ───────── ╮
 
-🎓 Systems Engineering student (8th cycle), Peru<br>
-📊 Building my path from data analyst to data scientist<br>
-🎨 Background in UX design — I care how data is presented, not just calculated<br>
+🎓 Systems Engineering, Peru<br>
+📊 Building my path<br>
 ☕ Fueled by coffee and curiosity<br>
 🌱 Currently sharpening statistics & end-to-end analytics projects
 
@@ -74,10 +73,9 @@
 
 <div align="center">
 
-📈 Building an end-to-end data analysis portfolio<br>
+📈 Building an end-to-end qa analysis portfolio<br>
 🔍 Practicing SQL + Power BI + Python on real datasets<br>
-📐 Strengthening statistics for the leap into data science<br>
-💼 Applying for data analyst internships<br>
+💼 Applying for QA internships<br>
 
 </div>
 
